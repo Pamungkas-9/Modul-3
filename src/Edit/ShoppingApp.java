@@ -107,6 +107,7 @@ public class ShoppingApp implements SistemBelanja {
         System.out.println("Sisa saldo: Rp" + getSaldoUser());
         System.out.println("Terima kasih telah berbelanja di Toko Sederhana!");
         System.out.println("Jangan Lupa Mampir Kembali Ya...");
+        System.out.println("Sukses selalu");
     }
 
     public String[] getItems() {
