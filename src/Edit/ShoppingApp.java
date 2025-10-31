@@ -106,6 +106,7 @@ public class ShoppingApp implements SistemBelanja {
         System.out.println("Total belanja: Rp" + total);
         System.out.println("Sisa saldo: Rp" + getSaldoUser());
         System.out.println("Terima kasih telah berbelanja di Toko Sederhana!");
+        System.out.println("Jangan Lupa Mampir Kembali Ya...");
     }
 
     public String[] getItems() {
@@ -143,5 +144,6 @@ public class ShoppingApp implements SistemBelanja {
     public int getMAX_ITEM() {
         return MAX_ITEM;
     }
+
 
 }
